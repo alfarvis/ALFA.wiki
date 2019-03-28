@@ -1,5 +1,7 @@
 #
-ALFA is a Data Science / Machine learning toolkit. It is free for personal and non-commercial purpose
+ALFA is a Data Science / Machine learning toolkit that lets your write codes using plain old English!!!
+
+It is free for personal and non-commercial purpose
 
 #
 ALFA currently supports the following algorithmic capabilities: 
