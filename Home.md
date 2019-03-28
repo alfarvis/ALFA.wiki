@@ -1,4 +1,3 @@
-#
 ALFA is a Data Science / Machine learning toolkit that lets you run complex algorithms using plain old English!!!
 
 It is free for personal and non-commercial purpose
