@@ -1,8 +1,4 @@
-Welcome to the ALFA wiki!
-
-ALFA is a Data Science / Machine learning toolkit
-
-It is free for personal and non-commercial purpose
+ALFA is a Data Science / Machine learning toolkit. It is free for personal and non-commercial purpose
 
 ALFA currently supports the following algorithmic capabilities: 
 
