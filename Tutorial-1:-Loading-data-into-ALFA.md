@@ -3,10 +3,16 @@
 __keywords:__ ALFA, basic, data loading
 
 <h2 id="H1">Opening Alfarvis</h2>
-Alfarvis is installed in a conda environment. To run Alfarvis, type the following commands in a kernel from the parent directory of the Alfarvis:
+Navigate to the directory where ALFA was downloaded
+### Windows
+Double click on the file named ALFA_WIN
+### Linux/macOS
+Open terminal and type the following commands
+	conda activate Alfarvis
+	python ./qt_run.py
 
-    conda activate Alfarvis
-    python ./qt_run.py
+# Tutorials
+To learn more about ALFA, visit our [wiki](https://github.com/Alfarvis/ALFA/wiki)
 
 
 ## Key Components of GUI
