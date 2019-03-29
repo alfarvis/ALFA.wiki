@@ -1,6 +1,19 @@
-[Home](https://github.com/alfarvis/ALFA/wiki)
-
-[Loading data into ALFA](https://github.com/alfarvis/ALFA/wiki/Tutorial-1:-Loading-data-into-ALFA)
+{{Sidebar
+| title = Tutorials
+| content1 =
+ {{Sidebar |child=yes
+  | title = Loading data into ALFA
+ }}
+| content2 =
+ {{Sidebar |child=yes
+  | title = Data Analytics
+  | heading1 = Data handling
+  | content1 = Content 2.1
+  | heading2 = Data statistics
+  |
+ }}
+| below = "below" text
+}}
 
 
 
