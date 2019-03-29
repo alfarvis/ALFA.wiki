@@ -10,7 +10,7 @@
   | heading1 = Data handling
   | content1 = Content 2.1
   | heading2 = Data statistics
-  |
+  | content2 = Content 2.2
  }}
 | below = "below" text
 }}
