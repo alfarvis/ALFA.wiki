@@ -13,6 +13,7 @@ Double click on the file named ALFA_WIN
 ### Linux/macOS
 
 Open terminal and type the following commands
+
     conda activate Alfarvis
     python ./qt_run.py
 
