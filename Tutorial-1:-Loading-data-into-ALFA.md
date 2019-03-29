@@ -2,7 +2,7 @@
 
 __keywords:__ ALFA, basic, data loading
 
-## Opening Alfarvis
+<h2 id="H1">Opening Alfarvis</h2>
 Alfarvis is installed in a conda environment. To run Alfarvis, type the following commands in a kernel from the parent directory of the Alfarvis:
 
     conda activate Alfarvis
