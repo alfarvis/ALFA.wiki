@@ -2,7 +2,9 @@
 
 The save command in Alfa is a very robust and a multipurpose command. We will look at each of its applications in detail in the following subsections
 
-1. Saving/Renaming a variable. Alfa automatically assigns names to different variables that are generated as output from various Alfa commands. These variables can be renamed by the user to a more intuitive or a user friendly name as shown in the following example. 
+## 1. Saving/Renaming a variable. 
+
+Alfa automatically assigns names to different variables that are generated as output from various Alfa commands. These variables can be renamed by the user to a more intuitive or a user friendly name as shown in the following example. 
 
         load tumor
         mean of area
