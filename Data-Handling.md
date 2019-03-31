@@ -9,4 +9,3 @@ __keywords:__ ALFA, data handling
 1. [Load Data](https://github.com/alfarvis/ALFA/wiki/Load-Data)
 2. [Filter](https://github.com/alfarvis/ALFA/wiki/Filter-Data)
 3. [Logical operations](https://github.com/alfarvis/ALFA/wiki/Logical-Operations)
-4. [Help](https://github.com/alfarvis/ALFA/wiki/Help) 
