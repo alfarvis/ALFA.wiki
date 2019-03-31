@@ -6,14 +6,13 @@ __keywords:__ ALFA, data handling
 
 # Outline
 
-1. [Load and Save](https://github.com/alfarvis/ALFA/wiki/Data-Handling#H1)
+1. [Load Data](https://github.com/alfarvis/ALFA/wiki/Data-Handling#H1)
 2. [Filter](https://github.com/alfarvis/ALFA/wiki/Data-Handling#H2)
 3. [Logical operations](https://github.com/alfarvis/ALFA/wiki/Data-Handling#H3)
 4. [Help](https://github.com/alfarvis/ALFA/wiki/Data-Handling#H4) 
 
-<h2 id="H1">Load and Save</h2>
+<h2 id="H1">Load Data</h2>
 
-### Loading Data
 You can ask Alfa to load a data file by using the __load__ command. Alfa has a flexible syntax. For example, all the commands below produce the same result:
 
     load tumor
@@ -29,7 +28,7 @@ Load command supports more files than just csv files. You can load an image file
 
 will load an image from database and display it in the visualization window.
 
-#### How does Alfa know where to load the file from?
+### How does Alfa know where to load the file from?
 
 There are three ways to add a custom data file so that Alfa can find it. 
 
