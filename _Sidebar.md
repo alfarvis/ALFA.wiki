@@ -3,6 +3,7 @@
     * [Opening Alfarvis](https://github.com/alfarvis/ALFA/wiki/Tutorial-1:-Loading-data-into-ALFA#H1)
 * [Data analytics](https://github.com/alfarvis/ALFA/wiki/Data-Analytics)
     * [Data handling](https://github.com/alfarvis/ALFA/wiki/Data-Handling)
+        * [Load Data](https://github.com/alfarvis/ALFA/wiki/Load-Data)
     * [Data statistics](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
     * [Data visualization](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
 * [Machine learning](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
