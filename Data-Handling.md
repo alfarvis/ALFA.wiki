@@ -49,8 +49,8 @@ The second command can lead to ambiguity if there are multiple abc data files in
 3. loading files directly
 If the file or the folder containing the file is not present in the Alfa path, just type load or import in the Alfa command window and Alfa will open up a dialog which will allow you to navigate to the folder where the file is present and load it.
 Use either of the following commands
-      load
-      import
+    load
+    import
 
 <h2 id="H2">Filter</h2>
 <h2 id="H3">Logical operations</h2>
