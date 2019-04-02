@@ -4,7 +4,7 @@ __keywords:__ ALFA, data filtering
 
 Data filtering is one of the basic functionalities of any data science toolkit. This basically includes extracting something interesting/relevant information from the big dataset. Alfa provides a large number of different functionalities to filter and explore big datasets. Let's look at each of them in detail.
 
-## 1. Filter names/strings
+## 1. Filter names/strings (Command: `contains`)
 
 This functionality allows users to filter datasets based on a string/substring present in a variable. This functionality also provides support for misspelt words. 
 As an example, consider a sports dataset (e.g. cricket, tennis, soccer, etc.) given to us and we want to analyze stats of a particular player, say for example, MS Dhoni's stats in a cricketing dataset. We can do this in ALFA using the following sequence of commands. 
@@ -29,6 +29,12 @@ Now, we can make this even more interesting. In order to use and apply this part
         count matches played
 
 The above set of commands filters the cricket dataset based on MS Dhoni and computes the total runs scored by Dhoni, his average and the number of matches played by him. 
+
+**Note**: The filter can be simply cleared by typing `clear` or `clear filter`. 
+
+## 2. Top/Bottom value filtering
+
+
 
 
 
