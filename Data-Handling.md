@@ -9,3 +9,5 @@ __keywords:__ ALFA, data handling
 1. [Load Data](https://github.com/alfarvis/ALFA/wiki/Load-Data)
 2. [Filter](https://github.com/alfarvis/ALFA/wiki/Filter-Data)
 3. [Logical operations](https://github.com/alfarvis/ALFA/wiki/Logical-Operations)
+4. [Concatenate arrays, Set reference labels](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions)
+5. [Save Data](https://github.com/alfarvis/ALFA/wiki/Save-Data)
