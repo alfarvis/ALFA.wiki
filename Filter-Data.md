@@ -19,7 +19,7 @@ The following commands would also work
 
 The command is `contains` and it outputs a logical vector with 1s where the desired string or a substring is found in the search variables. 
 
-Now, we can make this even more interesting. In order to use and apply this particular filter on all the following commands, use the command `set filter`. The usage is as follows:
+Now, we can make this even more interesting. In order to use and apply this particular filter in all the subsequent analysis, use the command `set filter`. The usage is as follows:
 
         load cricket
         batsman contains dhoni
@@ -30,7 +30,7 @@ Now, we can make this even more interesting. In order to use and apply this part
 
 The above set of commands filters the cricket dataset based on MS Dhoni and computes the total runs scored by Dhoni, his average and the number of matches played by him. 
 
-**Note**: The filter can be simply cleared by typing `clear` or `clear filter`. 
+**Note**: The filter can be cleared/disabled by typing `clear` or `clear filter`. 
 
 ## 2. Top/Bottom value filtering
 
