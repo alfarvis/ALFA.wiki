@@ -84,6 +84,7 @@ The logical vectors can be combined to create categorical arrays. Categorical ar
 
 ## 6. Print First/Last N values in an array     
 This command can be used to inspect an array/variable. This can be done by just typing 
+
          print first 10 values of housing price
          print last 10 cricketer names
 
