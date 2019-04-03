@@ -43,16 +43,48 @@ Using the top and bottom filtering, the largest or smallest N values could be fi
 
 Similar commands: `top`,`bottom`,`largest`,`smallest`
 
-## 3. `greater than`,`>`,`less than`,`<`,...
+## 3. `greater than`,`>`,`less than`,`<`,`between`...
 
 Examples:
 
         area > 50
         perimeter < 10
         area <= 400
+        perimeter between 20 and 50
 
-         
+## 4. Logical operations
 
+The logical arrays generated from the above mentioned filtering operations can be combined using logical operations such as `AND`,`OR`,`NOT`,`XOR`, and their corresponding symbols `&, ||, !, ^`
 
+Example:
+
+         height > 50
+         save as h1
+         height < 10
+         save as h2
+         h1 || h2
+         save as h3
+         set filter
+         [do further analysis]
+
+## 5. Create Categorical arrays
+The logical vectors can be combined to create categorical arrays. Categorical arrays can then be used as reference arrays for statistical and machine learning analysis. For example, in a housing dataset, I am interested in analyzing the characteristics of houses in different price ranges, their differences and similarities. I can do this by creating a categorical array as follows:
+
+         load housing data
+         price <= 250000
+         save as p1
+         price between 250000 and 750000
+         save as p2
+         price > 750000
+         save as p3
+         create categorical array from p1 p2 and p3
+         save as categPrice
+         set categPrice as reference
+         [do further analysis, see statistics, visualization, and machine learning]
+
+## 6. Print First/Last N values in an array     
+This command can be used to inspect an array/variable. This can be done by just typing 
+         print first 10 values of housing price
+         print last 10 cricketer names
 
 
