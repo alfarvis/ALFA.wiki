@@ -41,5 +41,6 @@ This will return the value of the maximum imdb rating and also the corresponding
 ***
 The row labels and ground truth can be cleared using `clear` command. 
 e.g. 
+
           clear row labels
           clear reference
