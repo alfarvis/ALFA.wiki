@@ -1,4 +1,4 @@
-# Miscellaneous Function
+# Miscellaneous Functions
 
 __keywords:__ ALFA, miscellaneous functions
 
