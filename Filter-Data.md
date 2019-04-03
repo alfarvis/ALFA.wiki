@@ -2,6 +2,14 @@
 
 __keywords:__ ALFA, data filtering
 
+OUTLINE
+1. Filter names/strings
+2. Top/Bottom value filtering
+3. `greater than`,`>`,`less than`,`<`,`between`...
+4. Logical operations
+5. Create Categorical arrays
+6. Print First/Last N values in an array  
+
 Data filtering is one of the basic functionalities of any data science toolkit. This basically includes extracting something interesting/relevant information from the big dataset. Alfa provides a large number of different functionalities to filter and explore big datasets. Let's look at each of them in detail.
 
 ## 1. Filter names/strings (Command: `contains`)
