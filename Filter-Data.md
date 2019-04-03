@@ -43,6 +43,15 @@ Using the top and bottom filtering, the largest or smallest N values could be fi
 
 Similar commands: `top`,`bottom`,`largest`,`smallest`
 
+Other filtering commands supported by ALFA: `greater than`,`>`,`less than`,`<`,...
+
+Examples:
+
+        area > 50
+        perimeter < 10
+        area <= 400
+
+         
 
 
 
