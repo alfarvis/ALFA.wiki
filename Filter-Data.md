@@ -43,7 +43,7 @@ Using the top and bottom filtering, the largest or smallest N values could be fi
 
 Similar commands: `top`,`bottom`,`largest`,`smallest`
 
-## 3. Other filtering commands supported by ALFA: `greater than`,`>`,`less than`,`<`,...
+## 3. `greater than`,`>`,`less than`,`<`,...
 
 Examples:
 
