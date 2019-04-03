@@ -7,7 +7,7 @@ Most of the data handling, statistics, visualization, and machine learning comma
 ## **OUTLINE**
 1. [Ground truth / Reference](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions#H1)
 2. [Row labels](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions#H2)
-3. [Concatenate arrays](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions#H3)
+
 
 <h2 id="H1"> 1. Ground truth / Reference </h2> 
 Supervised machine learning algorithms as well as a lot of statistical and visualization commands require a reference variable. For example, in tumor analysis, the reference variable could be whether the tumor is benign or malignant. The reference variables are mostly categorical variables as discussed in [data filtering](https://github.com/alfarvis/ALFA/wiki/Filter-Data). 
@@ -19,7 +19,7 @@ Here is an example of its usage. Please refer to the machine learning [tutorials
         set reference to rumor diagnosis OR
         set gt to tumor diagnosis OR
         
-This can be followed by machine learning code: 
+This can be followed by machine learning: 
 
         train support vector machine on the cancer dataset
         save model as svm1
@@ -36,6 +36,10 @@ Sometimes we require all the observations in our dataset to have row labels. The
 
 This will return the value of the maximum imdb rating and also the corresponding movie name (as it is our row label). 
 
-**NOTE**: You can also write `setrl`,`row labels`, etc. as long as it unambiguous for ALFA to resolve your intent. 
+**NOTE**: You can also write `setrl`,`set row`, etc. as long as it unambiguous for ALFA to resolve your intent. 
 
-<h2 id="H3"> 3. Concatenate arrays </h2> 
+***
+The row labels and ground truth can be cleared using `clear` command. 
+e.g. 
+          clear row labels
+          clear reference
