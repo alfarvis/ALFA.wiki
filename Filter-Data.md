@@ -12,7 +12,9 @@ Data filtering is one of the basic functionalities of any data science toolkit. 
 5. [Create Categorical arrays](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H5)
 6. [Print First/Last N values in an array](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H6)
 
-<h2 id="H1"> 1. Filter names/strings (Command: `contains`) </h2>
+<h2 id="H1"> 1. Filter names/strings </h2> 
+
+Command: `contains`
 
 This functionality allows users to filter datasets based on a string/substring present in a variable. This functionality also provides support for misspelt words. 
 As an example, consider a sports dataset (e.g. cricket, tennis, soccer, etc.) given to us and we want to analyze stats of a particular player, say for example, MS Dhoni's stats in a cricketing dataset. We can do this in ALFA using the following sequence of commands. 
@@ -51,7 +53,7 @@ Using the top and bottom filtering, the largest or smallest N values could be fi
 
 Similar commands: `top`,`bottom`,`largest`,`smallest`
 
-<h2 id="H3"> 3. `greater than`,`>`,`less than`,`<`,`between`... </h2>
+<h2 id="H3"> 3. "greater than",">","less than","<","between"... </h2>
 
 Examples:
 
