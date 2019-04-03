@@ -3,16 +3,16 @@
 __keywords:__ ALFA, data filtering
 
 OUTLINE
-1. Filter names/strings
-2. Top/Bottom value filtering
-3. `greater than`,`>`,`less than`,`<`,`between`...
-4. Logical operations
-5. Create Categorical arrays
-6. Print First/Last N values in an array  
+1. [Filter names/strings](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H1)
+2. [Top/Bottom value filtering](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H2)
+3. [`greater than`,`>`,`less than`,`<`,`between`...](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H3)
+4. [Logical operations](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H4)
+5. [Create Categorical arrays](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H5)
+6. [Print First/Last N values in an array](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H6)
 
 Data filtering is one of the basic functionalities of any data science toolkit. This basically includes extracting something interesting/relevant information from the big dataset. Alfa provides a large number of different functionalities to filter and explore big datasets. Let's look at each of them in detail.
 
-## 1. Filter names/strings (Command: `contains`)
+<h2 id="H1"> 1. Filter names/strings (Command: `contains`) </h2>
 
 This functionality allows users to filter datasets based on a string/substring present in a variable. This functionality also provides support for misspelt words. 
 As an example, consider a sports dataset (e.g. cricket, tennis, soccer, etc.) given to us and we want to analyze stats of a particular player, say for example, MS Dhoni's stats in a cricketing dataset. We can do this in ALFA using the following sequence of commands. 
@@ -40,7 +40,7 @@ The above set of commands filters the cricket dataset based on MS Dhoni and comp
 
 **Note**: The filter can be cleared/disabled by typing `clear` or `clear filter`. 
 
-## 2. Top/Bottom value filtering
+<h2 id="H2" 2. Top/Bottom value filtering </h2>
 
 Using the top and bottom filtering, the largest or smallest N values could be filtered out. This could be useful in many cases. For example, if we want to study tumors that are greater than a particular size, we can apply such filters of tumor size. Here is an example of its usage.
 
@@ -51,7 +51,7 @@ Using the top and bottom filtering, the largest or smallest N values could be fi
 
 Similar commands: `top`,`bottom`,`largest`,`smallest`
 
-## 3. `greater than`,`>`,`less than`,`<`,`between`...
+<h2 id="H3"> 3. `greater than`,`>`,`less than`,`<`,`between`... </h2>
 
 Examples:
 
@@ -60,7 +60,7 @@ Examples:
         area <= 400
         perimeter between 20 and 50
 
-## 4. Logical operations
+<h2 id="H4"> 4. Logical operations </h2>
 
 The logical arrays generated from the above mentioned filtering operations can be combined using logical operations such as `AND`,`OR`,`NOT`,`XOR`, and their corresponding symbols `&, ||, !, ^`
 
@@ -75,7 +75,7 @@ Example:
          set filter
          [do further analysis]
 
-## 5. Create Categorical arrays
+<h2 id="H5"> 5. Create Categorical arrays </h2>
 The logical vectors can be combined to create categorical arrays. Categorical arrays can then be used as reference arrays for statistical and machine learning analysis. For example, in a housing dataset, I am interested in analyzing the characteristics of houses in different price ranges, their differences and similarities. I can do this by creating a categorical array as follows:
 
          load housing data
@@ -90,7 +90,7 @@ The logical vectors can be combined to create categorical arrays. Categorical ar
          set categPrice as reference
          [do further analysis, see statistics, visualization, and machine learning]
 
-## 6. Print First/Last N values in an array     
+<h2 id="H6"> 6. Print First/Last N values in an array </h2>
 This command can be used to inspect an array/variable. This can be done by just typing 
 
          print first 10 values of housing price
