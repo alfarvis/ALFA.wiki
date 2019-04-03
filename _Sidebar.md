@@ -3,7 +3,6 @@
     * [Data handling](https://github.com/alfarvis/ALFA/wiki/Data-Handling)
         * [Load Data](https://github.com/alfarvis/ALFA/wiki/Load-Data)
         * [Filter Data](https://github.com/alfarvis/ALFA/wiki/Filter-Data)
-        * [Logical Operations](https://github.com/alfarvis/ALFA/wiki/Logical-Operations)
         * [Concatenate arrays, Set reference labels](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions)
         * [Save Data](https://github.com/alfarvis/ALFA/wiki/Save-Data)
     * [Data statistics](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
