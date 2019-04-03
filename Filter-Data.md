@@ -53,7 +53,7 @@ Using the top and bottom filtering, the largest or smallest N values could be fi
 
 Similar commands: `top`,`bottom`,`largest`,`smallest`
 
-<h2 id="H3"> 3. "greater than",">", "less than", "<", "between"... </h2>
+<h2 id="H3"> 3. "greater than", "less than", "between"... </h2>
 
 Examples:
 
