@@ -2,9 +2,10 @@
 * [Data analytics](https://github.com/alfarvis/ALFA/wiki/Data-Analytics)
     * [Data handling](https://github.com/alfarvis/ALFA/wiki/Data-Handling)
         * [Load Data](https://github.com/alfarvis/ALFA/wiki/Load-Data)
+        * [Save Data](https://github.com/alfarvis/ALFA/wiki/Save-Data)
         * [Filter Data](https://github.com/alfarvis/ALFA/wiki/Filter-Data)
         * [Concatenate arrays, Set reference labels](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions)
-        * [Save Data](https://github.com/alfarvis/ALFA/wiki/Save-Data)
+
     * [Data statistics](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
     * [Data visualization](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
 * [Machine learning](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
