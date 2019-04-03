@@ -34,6 +34,14 @@ The above set of commands filters the cricket dataset based on MS Dhoni and comp
 
 ## 2. Top/Bottom value filtering
 
+Using the top and bottom filtering, the largest or smallest N values could be filtered out. This could be useful in many cases. For example, if we want to study tumors that are greater than a particular size, we can apply such filters of tumor size. Here is an example of its usage.
+
+        load tumor data
+        find 20 largest tumors OR find top 20 tumors 
+        set filter
+        [extract properties]
+
+Similar commands: `top`,`bottom`,`largest`,`smallest`
 
 
 
