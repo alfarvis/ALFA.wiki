@@ -99,3 +99,20 @@ This command can be used to inspect an array/variable. This can be done by just 
          print last 10 cricketer names
 
 
+__Warning:__ If you are creating a new filter, while a filter already exists, they are composed together. For example:
+
+       find area.mean > 100
+       set filter
+       find area.mean < 500
+       set filter
+       range area.mean
+
+will give range of elements between 100 and 500. If you want only data less than 500, you can `clear filter` before creating a new filter as
+
+       find area.mean > 100
+       set filter
+       range area.mean
+       clear filter
+       find area.mean < 500
+       set filter
+       range area.mean
