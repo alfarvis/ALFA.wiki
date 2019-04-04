@@ -5,8 +5,8 @@ __keywords:__ ALFA, miscellaneous functions
 Most of the data handling, statistics, visualization, and machine learning commands in Alfarvis require reference variables, row and column labels, etc. for generating useful results. Here, we summarize different commands that could be used to handle these supporting variables. 
 
 ## **OUTLINE**
-1. [Ground truth / Reference](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions#H1)
-2. [Row labels](https://github.com/alfarvis/ALFA/wiki/Miscellaneous-Functions#H2)
+1. [Ground truth / Reference](#H1)
+2. [Row labels](#H2)
 
 
 <h2 id="H1"> 1. Ground truth / Reference </h2> 
