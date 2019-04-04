@@ -3,9 +3,9 @@
 __keywords:__ ALFA, summary statistics, descriptive statistics, groupwise
 
 ## **OUTLINE**
-1. [Filter names/strings](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H1)
-2. [Top/Bottom value filtering](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H2)
-3. [`greater than`,`>`,`less than`,`<`,`between`...](https://github.com/alfarvis/ALFA/wiki/Filter-Data#H3)
+1. [Basic statistics](https://github.com/alfarvis/ALFA/wiki/Descriptive-Statistics/#H1)
+2. [Summary statistics](https://github.com/alfarvis/ALFA/wiki/Descriptive-Statistics/#H2)
+3. [Groupwise statistics](https://github.com/alfarvis/ALFA/wiki/Descriptive-Statistics/#H3)
 
 <h2 id="H1"> 1. Basic statistics </h2>
 
