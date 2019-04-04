@@ -1,4 +1,4 @@
-# Data visualization
+# Classification
 
 __keywords:__ ALFA, classification, classifier
 
