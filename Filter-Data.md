@@ -98,6 +98,7 @@ This command can be used to inspect an array/variable. This can be done by just 
          print first 10 values of housing price
          print last 10 cricketer names
 
+***
 
 __Warning:__ If you are creating a new filter, while a filter already exists, they are composed together. For example:
 
