@@ -3,8 +3,8 @@
 __keywords:__ ALFA, summary statistics, descriptive statistics, groupwise
 
 ## **OUTLINE**
-1. [Basic statistics](https://github.com/alfarvis/ALFA/wiki/Descriptive-Statistics/#H1)
-2. [Summary statistics](https://github.com/alfarvis/ALFA/wiki/Descriptive-Statistics/#H2)
+1. [Basic statistics](#H1)
+2. [Summary statistics](#H2)
 3. [Groupwise statistics](#H3)
 
 <h2 id="H1"> 1. Basic statistics </h2>
