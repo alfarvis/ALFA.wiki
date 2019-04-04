@@ -1,15 +1,19 @@
-# Descriptive Statistics
+# Data visualization
 
-__keywords:__ ALFA, summary statistics, descriptive statistics, groupwise
+__keywords:__ ALFA, visualization
 
 ## **OUTLINE**
 1. [Line plot](#H1)
-2. [Bar plot](#H2)
+2. [Pie chart](#H2)
 3. [Histogram](#H3)
-4. [Pie chart](#H4)
-5. [Scatter plot](#H5)
-6. [Multi-scatter plot](#H6)
-7. [Comparative heatmap](#H7)
+4. [Bar plot](#H4)
+5. [Box plot](#H5)
+6. [Violin plot](#H6)
+7. [Scatter plot](#H7)
+8. [Multi-scatter plot](#H8)
+9. [Comparative heatmap](#H9)
+10. [Correlation map](#H10)
+
 
 <h2 id="H1"> 1. Line plot </h2>
 
