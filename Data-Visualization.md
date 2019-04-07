@@ -13,7 +13,18 @@ __keywords:__ ALFA, visualization
 8. [Multi-scatter plot](#H8)
 9. [Comparative heatmap](#H9)
 10. [Correlation map](#H10)
+ 
+We are going to illustrate each of the visualization functions on the following example dataset
+
+|Label|A|B|C|D|E|
+|---------|------|----------|
+| 1 | 23 | 36 | 45 | 54 | 88 |
+| 1 | 23 | 36 | 45 | 54 | 88 |
+| 1 | 23 | 36 | 45 | 54 | 88 |
+| 1 | 23 | 36 | 45 | 54 | 88 |
 
 
 <h2 id="H1"> 1. Line plot </h2>
+
+Line plot plots two variables against each other connected by a line segment. 
 
