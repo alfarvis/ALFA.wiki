@@ -16,14 +16,19 @@ __keywords:__ ALFA, visualization
  
 We are going to illustrate each of the visualization functions on the following example dataset
 
-|Label|A|B|C|D|E|
-|---------|------|----------|
-| 1 | 23 | 36 | 45 | 54 | 88 |
-| 1 | 23 | 36 | 45 | 54 | 88 |
-| 1 | 23 | 36 | 45 | 54 | 88 |
-| 1 | 23 | 36 | 45 | 54 | 88 |
-| 1 | 23 | 36 | 45 | 54 | 88 |
 
+|Label|A|B|
+|---------|------|----------|
+| 1 | 25 | 2 | 
+| 1 | 35 | 7 | 
+| 1 | 934 | 3 |
+| 1 | 2232 | 2.4 |
+| 1 | 110 | 10 |
+| 2 | 10 | 220 |
+| 2 | 7 | 300  |
+| 2 | 3 | 400 | 
+| 2 | 2 | 620 |
+| 2 | 1 | 270 |
 
 
 <h2 id="H1"> 1. Line plot </h2>
