@@ -22,6 +22,8 @@ We are going to illustrate each of the visualization functions on the following 
 | 1 | 23 | 36 | 45 | 54 | 88 |
 | 1 | 23 | 36 | 45 | 54 | 88 |
 | 1 | 23 | 36 | 45 | 54 | 88 |
+| 1 | 23 | 36 | 45 | 54 | 88 |
+
 
 
 <h2 id="H1"> 1. Line plot </h2>
