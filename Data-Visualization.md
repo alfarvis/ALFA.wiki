@@ -54,7 +54,7 @@ A histogram plot is used to visualize the distribution of data points for differ
 
 The figure below shows the bar graph for our dataset with label as our reference/groud_truth
 
-![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_bar_plot.png?raw=true)
+![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_histogram_plot_2.png?raw=true)
 
 <h2 id="H4"> 4. Bar plot </h2>
 
