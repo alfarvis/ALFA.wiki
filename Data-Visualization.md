@@ -60,7 +60,7 @@ For our example dataset, consider column1. If we divide the data into two groups
 
 A histogram plot is used to visualize the distribution of data points for different variables in the dataset.
 
-The figure below shows the bar graph for our dataset with label as our reference/ground_truth
+The figure below shows the histogram for our dataset with label as our reference/ground_truth
 
 ![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_histogram_plot_2.png?raw=true)
 
