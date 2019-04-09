@@ -16,6 +16,7 @@ __keywords:__ ALFA, visualization
  
 We are going to illustrate each of the visualization functions on the following example dataset
 
+ **Note**: All the figures are editable. Once a figure is plot, a menu will appear on the right side of the GUI to manually modify different plot parameters.
 
 |Label|Column1|Column2|
 |---------|------|----------|
@@ -52,7 +53,7 @@ For our example dataset, consider column1. If we divide the data into two groups
 
 A histogram plot is used to visualize the distribution of data points for different variables in the dataset.
 
-The figure below shows the bar graph for our dataset with label as our reference/groud_truth
+The figure below shows the bar graph for our dataset with label as our reference/ground_truth
 
 ![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_histogram_plot_2.png?raw=true)
 
@@ -60,7 +61,7 @@ The figure below shows the bar graph for our dataset with label as our reference
 
 A bar plot is used to visualize and compare the distribution of different variables in terms of their mean and standard deviation. A bar plot can also be used to visualize the distribution of the same variable across multiple categories by setting the categorical variable as your reference. 
 
-The figure below shows the bar graph for our dataset with label as our reference/groud_truth
+The figure below shows the bar graph for our dataset with label as our reference/ground_truth
 
 ![Figure 4](https://github.com/alfarvis/ALFA/blob/master/figures/example_bar_plot.png?raw=true)
 
@@ -68,14 +69,29 @@ The figure below shows the bar graph for our dataset with label as our reference
 
 A box plot is used to visualize and compare the distribution of different variables in terms of their median and the interquartile range. 
 
-The figure below shows the box plot for our dataset with label as our reference/groud_truth
+The figure below shows the box plot for our dataset with label as our reference/ground_truth
 
 ![Figure 5](https://github.com/alfarvis/ALFA/blob/master/figures/example_box_plot.png?raw=true)
 
 <h2 id="H6"> 6. Violin plot </h2>
 
-A violi plot is used to visualize and compare the actual distribution of different variables. 
+A violin plot is used to visualize and compare the actual distribution of different variables. 
 
-The figure below shows the box plot for our dataset with label as our reference/groud_truth
+The figure below shows the box plot for our dataset with label as our reference/ground_truth
 
 ![Figure 6](https://github.com/alfarvis/ALFA/blob/master/figures/example_violin_plot.png?raw=true)
+
+<h2 id="H7"> 7. Scatter plot </h2>
+
+A scatter plot is used to visualize the relationship between two variables. The scatterplot can be further modified to add the trend line or the data distribution plots to the figure. The ground truth can be further visualized by adding a color scale to the points on the scatterplot.
+
+The figure below shows the scatterplot for our dataset with label as our reference/ground_truth
+
+![Figure 7](https://github.com/alfarvis/ALFA/blob/master/figures/example_scatter_plot.png?raw=true)
+
+<h2 id="H8"> 8. Multi-scatter plot </h2>
+
+A multi-scatter plot is used to visualize the relationship between multiple variables. All the features
+The figure below shows the scatterplot for our dataset with label as our reference/ground_truth
+
+![Figure 7](https://github.com/alfarvis/ALFA/blob/master/figures/example_scatter_plot.png?raw=true)
