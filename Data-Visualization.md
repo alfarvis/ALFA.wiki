@@ -13,10 +13,10 @@ __keywords:__ ALFA, visualization
 8. [Multi-scatter plot](#H8)
 9. [Comparative heatmap](#H9)
 10. [Correlation map](#H10)
+
+**Note**: All the figures are editable. Once a figure is plot, a menu will appear on the right side of the GUI to manually modify different plot parameters.
  
 We are going to illustrate each of the visualization functions on the following example dataset
-
- **Note**: All the figures are editable. Once a figure is plot, a menu will appear on the right side of the GUI to manually modify different plot parameters.
 
 |Label|Column1|Column2|
 |---------|------|----------|
@@ -92,6 +92,6 @@ The figure below shows the scatterplot for our dataset with label as our referen
 <h2 id="H8"> 8. Multi-scatter plot </h2>
 
 A multi-scatter plot is used to visualize the relationship between multiple variables. All the features
-The figure below shows the scatterplot for our dataset with label as our reference/ground_truth
+The figure below shows the multi-scatterplot for our dataset with label as our reference/ground_truth
 
-![Figure 7](https://github.com/alfarvis/ALFA/blob/master/figures/example_scatter_plot.png?raw=true)
+![Figure 7](https://github.com/alfarvis/ALFA/blob/master/figures/example_multi_scatter_plot.png?raw=true)
