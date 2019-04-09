@@ -53,6 +53,22 @@ For our example dataset, consider column1. If we divide the data into two groups
 
 A bar plot is used to visualize and compare the distribution of different variables in terms of their mean and standard deviation. A bar plot can also be used to visualize the distribution of the same variable across multiple categories by setting the categorical variable as your reference. 
 
-The figure below shows the bar graph for our dataset with label set as our reference/groud_truth
+The figure below shows the bar graph for our dataset with label as our reference/groud_truth
 
 ![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_bar_plot.png?raw=true)
+
+<h2 id="H3"> 2. Box plot </h2>
+
+A bar plot is used to visualize and compare the distribution of different variables in terms of their median and the interquartile range. 
+
+The figure below shows the box plot for our dataset with label as our reference/groud_truth
+
+![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_box_plot.png?raw=true)
+
+<h2 id="H4"> 2. Violin plot </h2>
+
+A bar plot is used to visualize and compare the distribution of different variables in terms of their mean and standard deviation. A bar plot can also be used to visualize the distribution of the same variable across multiple categories by setting the categorical variable as your reference. 
+
+The figure below shows the bar graph for our dataset with label set as our reference/groud_truth
+
+![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_violin_plot.png?raw=true)
