@@ -34,5 +34,25 @@ We are going to illustrate each of the visualization functions on the following 
 <h2 id="H1"> 1. Line plot </h2>
 
 Line plot plots two variables against each other connected by a line segment. 
-Figure 1 shows a line plot corresponding to column1 
+The figure below shows a line plot corresponding to column1.
 
+![Figure 1](https://github.com/alfarvis/ALFA/blob/master/figures/example_line_plot.png?raw=true)
+
+
+
+<h2 id="H2"> 2. Pie chart </h2>
+
+A pie chart is a visualization technique used to visualize the numerical portion for different quantities. The arc length or the angle for each group is directly proportional to the quantity represented. For a categorical variable, a pie chart can be used to visualize the number of observations corresponding to each category.
+
+For our example dataset, consider column1. If we divide the data into two groups (values greater than 30 and less than 30), the pie chart would look as follows:
+
+![Figure 2](https://github.com/alfarvis/ALFA/blob/master/figures/example_pie_chart.png?raw=true)
+
+
+<h2 id="H3"> 2. Bar plot </h2>
+
+A bar plot is used to visualize and compare the distribution of different variables in terms of their mean and standard deviation. A bar plot can also be used to visualize the distribution of the same variable across multiple categories by setting the categorical variable as your reference. 
+
+The figure below shows the bar graph for our dataset with label set as our reference/groud_truth
+
+![Figure 3](https://github.com/alfarvis/ALFA/blob/master/figures/example_bar_plot.png?raw=true)
