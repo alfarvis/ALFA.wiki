@@ -11,12 +11,12 @@ __keywords:__ ALFA, visualization
 6. [Violin plot](#H6)
 7. [Scatter plot](#H7)
 8. [Multi-scatter plot](#H8)
-9. [Comparative heatmap](#H9)
+9. [Relationship heatmap](#H9)
 10. [Correlation map](#H10)
 
 **Note**: All the figures are editable. Once a figure is plot, a menu will appear on the right side of the GUI to manually modify different plot parameters.
 
-**Commands**: You can use any command as long as it contains enough information to unambiguously identify user's intentions. For example if we want to create a pie chart, any of the following commands will work:
+**Command Syntax**: You can use any command as long as it contains enough information to unambiguously identify user's intentions. For example if we want to create a pie chart, any of the following commands will work:
         
         plot pie chart
         pie 
@@ -103,6 +103,12 @@ The figure below shows the multi-scatterplot for our dataset with label as our r
 
 ![Figure 8](https://github.com/alfarvis/ALFA/blob/master/figures/example_multi_scatter_plot.png?raw=true)
 
-<h2 id="H9"> 9. Comparative heatmap </h2>
+<h2 id="H9"> 9. Relationship heatmap </h2>
 
-A comparative heatmap is similar to 
+A comparative heatmap is similar to a scatterplot except that it plots the relationship in the form of a heatmap instead of a scatter plot and is only used to visualization relationship between categorical variables.
+
+<h2 id="H10"> 8. Correlation plot </h2>
+
+A correlation plot visualizes the correlation coefficient between multiple variables and displays it in the form of a color coded matrix. An example correlation map for our dataset is shown below:
+
+![Figure 10](https://github.com/alfarvis/ALFA/blob/master/figures/example_correlation_plot.png?raw=true)
