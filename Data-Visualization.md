@@ -15,6 +15,13 @@ __keywords:__ ALFA, visualization
 10. [Correlation map](#H10)
 
 **Note**: All the figures are editable. Once a figure is plot, a menu will appear on the right side of the GUI to manually modify different plot parameters.
+
+**Commands**: You can use any command as long as it contains enough information to unambiguously identify user's intentions. For example if we want to create a pie chart, any of the following commands will work:
+        
+        plot pie chart
+        pie 
+        pie plot
+        pie graph 
  
 We are going to illustrate each of the visualization functions on the following example dataset
 
@@ -94,4 +101,8 @@ The figure below shows the scatterplot for our dataset with label as our referen
 A multi-scatter plot is used to visualize the relationship between multiple variables. All the features
 The figure below shows the multi-scatterplot for our dataset with label as our reference/ground_truth
 
-![Figure 7](https://github.com/alfarvis/ALFA/blob/master/figures/example_multi_scatter_plot.png?raw=true)
+![Figure 8](https://github.com/alfarvis/ALFA/blob/master/figures/example_multi_scatter_plot.png?raw=true)
+
+<h2 id="H9"> 9. Comparative heatmap </h2>
+
+A comparative heatmap is similar to 
