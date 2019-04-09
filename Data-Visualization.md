@@ -17,21 +17,22 @@ __keywords:__ ALFA, visualization
 We are going to illustrate each of the visualization functions on the following example dataset
 
 
-|Label|A|B|
+|Label|Column1|Column2|
 |---------|------|----------|
-| 1 | 25 | 2 | 
-| 1 | 35 | 7 | 
-| 1 | 934 | 3 |
-| 1 | 2232 | 2.4 |
-| 1 | 110 | 10 |
-| 2 | 10 | 220 |
-| 2 | 7 | 300  |
-| 2 | 3 | 400 | 
-| 2 | 2 | 620 |
-| 2 | 1 | 270 |
+| Group1 | 250 | 54 | 
+| Group1 | 350 | 27 | 
+| Group1 | 234 | 25 |
+| Group1 | 223 | 36 |
+| Group1 | 210 | 45 |
+| Group2 | 45 | 220 |
+| Group2 | 35 | 300  |
+| Group2 | 25 | 400 | 
+| Group2 | 33 | 620 |
+| Group2 | 27 | 270 |
 
 
 <h2 id="H1"> 1. Line plot </h2>
 
 Line plot plots two variables against each other connected by a line segment. 
+Figure 1 shows a line plot corresponding to column1 
 
