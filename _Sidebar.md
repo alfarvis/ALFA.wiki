@@ -9,7 +9,7 @@
         * [Descriptive statistics](https://github.com/alfarvis/ALFA/wiki/Descriptive-Statistics)
         * [Advanced statistics](https://github.com/alfarvis/ALFA/wiki/Advanced-Statistics)
     * [Data visualization](https://github.com/alfarvis/ALFA/wiki/Data-Visualization)
-* [Machine learning](https://github.com/alfarvis/ALFA/wiki/Tutorial-2:-Data-Handling)
+* [Machine learning](https://github.com/alfarvis/ALFA/wiki/Machine-Learning)
     * [Classification](https://github.com/alfarvis/ALFA/wiki/Classification)
     * [Regression](https://github.com/alfarvis/ALFA/wiki/Regression)
     * [Cluster Analysis](https://github.com/alfarvis/ALFA/wiki/Cluster-Analysis)
