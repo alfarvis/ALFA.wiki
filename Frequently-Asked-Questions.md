@@ -3,7 +3,7 @@
 __What if a command fails to execute?__
 
 If a command failed to execute, Alfa waits for you to correct any errors that Alfa encountered. For example, you asked to load a file but the file is corrupted, Alfa will say "Failed to load file". In such a scenario, you can retry the command with a different set of inputs.
-
+***
 __What to do if user input is ambiguous?__
 
 Alfa resolves ambiguous queries by asking for user input to resolve the ambiguity. For example, if you input
@@ -29,7 +29,7 @@ The user can then resolve the ambiguity by responding back as
       I want you to load Madrid air quality 2001 data
 
 And then Alfa will load the correct data.
-
+***
 __What if Alfa fails to resolve the user input?__
 
 In these cases, Alfa provides unique names for each object, command, and file that it knows about. The user can then refer to files and commands by their names and Alfa will immediately recognize them. These names are auto-generated but are human readable. For example, the name for load command is _load.import_. You can get a list of commands and their names by calling
@@ -47,7 +47,7 @@ If you want to load madrid air quality from 2004 without any ambiguity, you can 
 The results saved by Alfa are also saved using unique names. You can list available csv files loaded in history by calling
 
     list available csv files in history
-
+***
 ### Adding a custom data file into Alfa
 There are two ways to add a custom data file so that Alfa can find it. The first method is to edit _Alfarvis/resources/file_database.csv_ to add the path to the file and specify the keywords associated with the file. This process is tedious but allows the user to add custom keywords describing the file.
 
