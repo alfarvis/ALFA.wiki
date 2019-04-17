@@ -1,4 +1,5 @@
 * [Home](https://github.com/alfarvis/ALFA/wiki)
+* [Getting Started](https://github.com/alfarvis/ALFA/wiki/Tutorial-1:-Loading-data-into-ALFA)
 * [Data analytics](https://github.com/alfarvis/ALFA/wiki/Data-Analytics)
     * [Data handling](https://github.com/alfarvis/ALFA/wiki/Data-Handling)
         * [Load Data](https://github.com/alfarvis/ALFA/wiki/Load-Data)
@@ -14,7 +15,6 @@
     * [Cluster Analysis](https://github.com/alfarvis/ALFA/wiki/Cluster-Analysis)
     * [Dimensionality Reduction](https://github.com/alfarvis/ALFA/wiki/Dimensionality-Reduction)
 * [Programming in ALFA](https://github.com/alfarvis/ALFA/wiki/Programming-ALFA)
-* [Help](https://github.com/alfarvis/ALFA/wiki/Tutorial-1:-Loading-data-into-ALFA)
 * [FAQs](https://github.com/alfarvis/ALFA/wiki/Tutorial-1:-Loading-data-into-ALFA)
 * [ALFA notebooks](https://github.com/alfarvis/ALFA/wiki/Tutorial-1:-Loading-data-into-ALFA)
 
