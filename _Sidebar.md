@@ -17,4 +17,6 @@
 * [Programming in ALFA](https://github.com/alfarvis/ALFA/wiki/Programming-ALFA)
 * [FAQs](https://github.com/alfarvis/ALFA/wiki/Frequently-Asked-Questions)
 * [ALFA notebooks](https://github.com/alfarvis/ALFA/wiki/ALFA-Notebooks)
+* [Tutorials](https://github.com/alfarvis/ALFA/wiki/ALFA-Tutorials)
+
 
