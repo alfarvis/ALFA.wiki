@@ -16,6 +16,5 @@ Here is an example of basic data exploration of a batsman's records using ALFA
 
 **Step1:** Filter my batsmen list to only get data corresponding to MS Dhoni.
 
-`batsman contains dhoni`
-
-`set filter`
+    batsman contains dhoni
+    set filter
