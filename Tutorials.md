@@ -10,11 +10,54 @@ Before beginning the tutorials, download the following datasets
 ## Tutorial 1: Data Exploration
 Data exploration deals with techniques used to get some useful insights from the input data and generally make sense of the data. Some of the commonly used techniques for data exploration comprise data filtering, statistics, and visualization.
 
-Consider the IPL Cricket dataset. I want to look at MS Dhoni's records and find out his average, strike rate, his highest score, and other interesting insights from his record. 
+### Basic Analysis 
+Consider the IPL Cricket dataset. I want to look at MS Dhoni's records and calculate the following:
+1. Average 
+2. Strike rate
+3. Highest score
+4. Lowest score
+5. Total runs scored 
 
+ 
 Here is an example of basic data exploration of a batsman's records using ALFA
 
-**Step1:** Filter my batsmen list to only get data corresponding to MS Dhoni.
+**Filter** the batsmen list to only get data corresponding to **MS Dhoni**.
 
     batsman contains dhoni
     set filter
+
+Let's get some insight into MS Dhoni's records
+
+**Average**
+
+    set reference to match.id # This will set our reference to match ids, so that we calculate stats per match
+    groupwise sum of batsman.runs  # This command will calculate runs scored in each match
+    save as groupwiseSumRuns # Save the result from previous command in the variable: groupwiseSumRuns
+    mean of groupwiseSumRuns
+
+**Strike rate**
+
+    mean of batsman.runs
+
+**Highest score**
+
+    max of groupwiseSumRuns
+
+**Lowest score**
+
+    min of groupwiseSumRuns
+
+**Total runs scored**
+
+    sum of groupwiseSumRuns
+
+_**Assignment 1.1**_
+Calculate these statistics for 3 other batsmen
+_**Assignment 1.2**_
+What other statistical metrics can be computed for a batsman? How to calculate these metrics?
+
+
+
+
+    
+
