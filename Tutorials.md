@@ -87,13 +87,17 @@ Consider the breast cancer dataset. As a refresher, this dataset consists of dif
 Let us look at different exploratory scenarios and see which visualization techniques would help with each of the scenarios.
     
 1. Visualize distribution of feature, say area
-Ans. Histogram 
+
+   **Histogram **
 2. Compare the distribution of a feature for the two categories (benign and malignant)
-Ans. Bar plot, Violin plot, Box plot.
+
+   Ans. Bar plot, Violin plot, Box plot.
 3. Visualize the relationship between two features, say area and perimeter
-Ans. Scatterplot
+
+   **Scatterplot**
 4. Visualization relationships between multiple features
-Ans. Correlation, Multiscatterplot
+
+   **Correlation, Multiscatterplot**
 
 Try each of these different visualization techniques and understand how they work. 
 
