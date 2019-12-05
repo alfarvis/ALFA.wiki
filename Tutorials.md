@@ -72,27 +72,13 @@ Calculate the following statistics for a batsman vs. bowler
 Visualization comprises of a range of techniques that allow you to visualize the distribution and intrinsic patterns of various features as well their relationships with one another and the final outcome. 
 Review the [visualization wiki](https://github.com/alfarvis/ALFA/wiki/Data-Visualization) to review different visualization capabilities of ALFA. 
 
-### Histogram
-Histograms are extremely useful when we are interested in visualizing the distribution of a feature or the frequency of occurrence of its elements.  
+It is very important identify the visualization technique useful for different tasks.
 
-Continuing with our previous example...
+For example, **which visualization technique should be used to visualize the frequency of different kinds of dismissals for MS Dhoni?**
 
-Histograms can be used to visualize
+_**Ans. Histogram or pie chart**_
 
-1. Frequency of 0s, 1s, 2s,...,4s, and 6s scored by MS Dhoni
-     
-    `histogram of batsman.runs`
-
-Also try `pie chart` instead of histogram
-
-2. Frequency of different kinds of dismissals for MS Dhoni
-    
-    `histogram of dismissal.kind`
-
-3. Distribution of runs scored per innings for MS Dhoni
-
-    `histogram of groupwiseSumRuns`
-
+Usage: `histogram of dismissal.kind`
 
 
     
