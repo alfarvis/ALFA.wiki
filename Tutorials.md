@@ -76,15 +76,15 @@ Continuing with our previous example...
 Histograms can be used to visualize
 1. Frequency of 0s, 1s, 2s,...,4s, and 6s scored by MS Dhoni
      
-    histogram of batsman.runs
+    `histogram of batsman.runs`
 
 2. Frequency of different kinds of dismissals for MS Dhoni
     
-    histogram of dismissal.kind
+    `histogram of dismissal.kind`
 
 3. Distribution of runs scored per innings for MS Dhoni
 
-    histogram of groupwiseSumRuns
+    `histogram of groupwiseSumRuns`
 
 
 
