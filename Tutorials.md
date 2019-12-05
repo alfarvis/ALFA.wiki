@@ -101,5 +101,11 @@ Let us look at different exploratory scenarios and see which visualization techn
 
 Try each of these different visualization techniques and understand how they work. 
 
-Check out this [ALFA notebook](https://alfarvis.github.io/ALFA/notebooks/wiki_bcdataset_eda.html) to see different exploratory techniques in action
+## ALFA Notebooks
+
+Here is a list of ALFA notebooks demonstrating different exploratory techniques across all the three datasets. 
+1. [IPL Cricket dataset]
+2. [Breast cancer dataset](https://alfarvis.github.io/ALFA/notebooks/wiki_bcdataset_eda.html) 
+3. [IRIS dataset]
+
 
