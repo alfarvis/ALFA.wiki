@@ -1,16 +1,12 @@
-# Introduction to Data Science
-
-We have designed a series of tutorials covering different concepts of data science. 
+# Tutorial 1: Data Exploration
+Data exploration deals with techniques used to get some useful insights from the input data and generally make sense of the data. Some of the commonly used techniques for data exploration comprise data filtering, statistics, and visualization.
 
 Before beginning the tutorials, download the following datasets
 1. [IPL Cricket dataset](https://www.kaggle.com/manasgarg/ipl/download/FGlDWQtuT2fCbpK6ETbr%2Fversions%2FzWlokBmvake1NNe0l9Tx%2Ffiles%2Fdeliveries.csv?datasetVersionNumber=1)
 2. [Breast cancer dataset](https://www.kaggle.com/uciml/breast-cancer-wisconsin-data/download/sZAHVX74GzL8DkikkBxh%2Fversions%2FYKMwG6P7QgYwcBBhHi0D%2Ffiles%2Fdata.csv?datasetVersionNumber=1)
 3. [IRIS dataset](https://www.kaggle.com/uciml/iris/download/umHgwHOc1rVrZFPql37U%2Fversions%2F4B2ilf6XKC65wEayon4D%2Ffiles%2FIris.csv?datasetVersionNumber=1)
 
-## Tutorial 1: Data Exploration
-Data exploration deals with techniques used to get some useful insights from the input data and generally make sense of the data. Some of the commonly used techniques for data exploration comprise data filtering, statistics, and visualization.
-
-### Basic Analysis 
+## Preliminary Statistical Analysis 
 Consider the IPL Cricket dataset. I want to look at MS Dhoni's records and calculate the following:
 1. Average 
 2. Strike rate
@@ -69,6 +65,26 @@ Calculate the following statistics for a batsman vs. bowler
 * Average
 * Strike rate
 (HINT: Filter both bowler and the batsman)
+
+## Visualization
+Visualization comprises of a range of techniques that allow you to visualize the distribution and intrinsic patterns of various features as well their relationships with one another and the final outcome. 
+
+### Histogram
+Histograms are extremely useful when we are interested in visualizing the distribution of a feature or the frequency of occurrence of its elements.  
+
+Continuing with our previous example...
+Histograms can be used to visualize
+1. Frequency of 0s, 1s, 2s,...,4s, and 6s scored by MS Dhoni
+     
+    histogram of batsman.runs
+
+2. Frequency of different kinds of dismissals for MS Dhoni
+    
+    histogram of dismissal.kind
+
+3. Distribution of runs scored per innings for MS Dhoni
+
+    histogram of groupwiseSumRuns
 
 
 
