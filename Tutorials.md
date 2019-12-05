@@ -80,6 +80,22 @@ _**Ans. Histogram or pie chart**_
 
 Usage: `histogram of dismissal.kind`
 
+***
 
+Consider the breast cancer dataset. As a refresher, this dataset consists of different features describing the characteristics of cell nuclei present in the image and the goal is predict benign vs. malignant tumor using these features. 
+
+Let us look at different exploratory scenarios and see which visualization techniques would help with each of the scenarios.
     
+1. Visualize distribution of feature, say area
+Ans. Histogram 
+2. Compare the distribution of a feature for the two categories (benign and malignant)
+Ans. Bar plot, Violin plot, Box plot.
+3. Visualize the relationship between two features, say area and perimeter
+Ans. Scatterplot
+4. Visualization relationships between multiple features
+Ans. Correlation, Multiscatterplot
+
+Try each of these different visualization techniques and understand how they work. 
+
+Check out this [ALFA notebook](https://alfarvis.github.io/ALFA/notebooks/wiki_bcdataset_eda.html) to see different exploratory techniques in action
 
