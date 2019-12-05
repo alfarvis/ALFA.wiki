@@ -55,7 +55,22 @@ _**Assignment 1.1**_
 Calculate these statistics for 3 other batsmen
 
 _**Assignment 1.2**_
-What other statistical metrics can be computed for a batsman? How to calculate these metrics?
+What other statistical metrics can be computed for a batsman? 
+
+_**Assignment 1.3**_
+Calculate the following statistics for any bowler
+* Number of wickets taken
+* Average
+* Strike rate
+
+_**Assignment 1.4**_
+Calculate the following statistics for a batsman vs. bowler
+* Number of runs scored
+* Average
+* Strike rate
+(HINT: Filter both bowler and the batsman)
+
+
 
 
 
