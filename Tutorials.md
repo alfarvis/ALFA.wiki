@@ -7,6 +7,8 @@ Before beginning the tutorials, download the following datasets
 3. [IRIS dataset](https://www.kaggle.com/uciml/iris/download/umHgwHOc1rVrZFPql37U%2Fversions%2F4B2ilf6XKC65wEayon4D%2Ffiles%2FIris.csv?datasetVersionNumber=1)
 
 ## Preliminary Statistical Analysis 
+Review the [data analytics wiki](https://github.com/alfarvis/ALFA/wiki/Data-Analytics) to review different visualization capabilities of ALFA. 
+
 Consider the IPL Cricket dataset. I want to look at MS Dhoni's records and calculate the following:
 1. Average 
 2. Strike rate
@@ -68,6 +70,7 @@ Calculate the following statistics for a batsman vs. bowler
 
 ## Visualization
 Visualization comprises of a range of techniques that allow you to visualize the distribution and intrinsic patterns of various features as well their relationships with one another and the final outcome. 
+Review the [visualization wiki](https://github.com/alfarvis/ALFA/wiki/Data-Visualization) to review different visualization capabilities of ALFA. 
 
 ### Histogram
 Histograms are extremely useful when we are interested in visualizing the distribution of a feature or the frequency of occurrence of its elements.  
