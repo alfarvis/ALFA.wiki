@@ -73,7 +73,9 @@ Visualization comprises of a range of techniques that allow you to visualize the
 Histograms are extremely useful when we are interested in visualizing the distribution of a feature or the frequency of occurrence of its elements.  
 
 Continuing with our previous example...
+
 Histograms can be used to visualize
+
 1. Frequency of 0s, 1s, 2s,...,4s, and 6s scored by MS Dhoni
      
     `histogram of batsman.runs`
@@ -87,8 +89,6 @@ Also try `pie chart` instead of histogram
 3. Distribution of runs scored per innings for MS Dhoni
 
     `histogram of groupwiseSumRuns`
-
-### Bar plot
 
 
 
