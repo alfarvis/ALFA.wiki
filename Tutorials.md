@@ -88,10 +88,10 @@ Let us look at different exploratory scenarios and see which visualization techn
     
 1. Visualize distribution of feature, say area
 
-   **Histogram **
+   **Histogram**
 2. Compare the distribution of a feature for the two categories (benign and malignant)
 
-   Ans. Bar plot, Violin plot, Box plot.
+   **Bar plot, Violin plot, Box plot.**
 3. Visualize the relationship between two features, say area and perimeter
 
    **Scatterplot**
